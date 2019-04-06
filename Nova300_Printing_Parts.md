@@ -14,5 +14,5 @@ Print four of each, no support.  There'll be a little cleanup inside the bed_low
 Three of these are used to route cables underneath the printer.  They mount directly to the Y linear rails.
 * One is used on the power-supply side, for power cables & the right Z motor
 * Two are used on the electronics side: 
-** one for power cables, right Z motor and Y motor cables
-** One for the bed cables, with enough slack that the bed can move freely.
+  * one for power cables, right Z motor and Y motor cables
+  * One for the bed cables, with enough slack that the bed can move freely.
