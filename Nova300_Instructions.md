@@ -1,0 +1,18 @@
+Building the Nova 300 3D Printer in <a bunch> of <difficulty level> steps!
+
+1. Get all your parts together, or check over your kit: [[Bill of Materials|Nova300_BOM]]
+2. Print any parts needed: [[Printing your Parts|Nova300_Printing_Parts]]
+3. Lasercut the frame stiffening components: [[Lasercutting the Frame|Nova300_Lasercutting_Parts]]
+4. [[Frame Assembly|Nova300_Frame_Assembly]]
+5. [[Y Axis Assembly|Nova300_Y_Axis]]
+6. [[Z Axis Assembly|Nova300_Z_Axis]]
+7. [[X Axis Assembly|Nova300_X_Axis]]
+8. [[Hotend Carriage Assembly|Nova300_Hotend_Carriage]]
+9. [[Extruder Assembly|Nova300_Extruder_Assembly]]
+10. [[Bed Assembly|Nova300_Bed_Assembly]]
+11. [[Power Supply Wiring|Nova300_Power_Supply_Wiring]]
+12. Electronics option 1: [[Einsy Rambo Installation|Nova300_Einsy_Rambo]]
+13. Electronics option 2: [[MKS or Other Electronics Installation|Nova300_MKS]]
+14. [[Firmware Configuration|Nova300_Firmware]]
+15. [[Software (Slic3r) Coniguration|Nova300_Software]]
+16. [[First Print|Nova300_First_Print]]
