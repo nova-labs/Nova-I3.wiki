@@ -9,5 +9,4 @@ The Nova 300 comes equipped with a USB B port to connect it to a computer, and i
 # Building Your Own
 [Nova Labs](https://www.nova-labs.org/) sells kits of this printer, and provides assistance building.  However, we will maintain a full Bill of Materials and instructions on this page - the Nova 300 is an open source machine, and will remain so.
 
-* [[Bill of Materials|Nova300_BOM]]
-* [[Instructions|Nova300_Instructions]]
+[Nova 300 Instructions](https://nova-labs.org/wiki/nova300)
